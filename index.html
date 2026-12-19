@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>이향 Hyang LEE</title>
+<meta name="claude:search" content="A bilingual English and Korean academic homepage for a translation and interpreting studies researcher. Visitors read the profile, education and positions, a filterable publication list, teaching, books and translations, presentations, projects, awards and interpreting experience, and see a dotted timeline of publications by year and language. It looks like a clean scholarly faculty page with a deep blue header band.">
+<meta name="description" content="Hyang LEE (Lee Hyang Marina, 이향), Professor, Department of French Language and Literature, Hankuk University of Foreign Studies. Research on the history of interpreting, translation and interpreting ethics, interpreting for refugees, the institutionalization of Translation and Interpreting Studies, and the philosophy of translation.">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Hyang LEE","alternateName":["Lee Hyang Marina","이향","이 향"],"jobTitle":"Professor","email":"leehyang@hufs.ac.kr","affiliation":{"@type":"CollegeOrUniversity","name":"Hankuk University of Foreign Studies"},"alumniOf":[{"@type":"CollegeOrUniversity","name":"Hankuk University of Foreign Studies"},{"@type":"CollegeOrUniversity","name":"École Supérieure d’Interprètes et de Traducteurs (ESIT)"}],"knowsAbout":["History of Interpreting","Translation and Interpreting Ethics","Interpreting for Refugees","Institutionalization of Translation and Interpreting Studies","Philosophy of Translation","Translation Studies"],"identifier":"https://orcid.org/0000-0002-0025-177X","sameAs":["https://scholar.google.com/citations?user=cShLeSwAAAAJ","https://orcid.org/0000-0002-0025-177X"]}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@600;700&family=Noto+Sans+KR:wght@400;500;700&display=swap">
+<style>
+/* VOICE formal, quiet academic faculty page for an international readership
+   IDEA a bilingual scholarly edition: English leads, the Korean original sits beneath it
+   PICTURE a timeline at true year scale, one dot per article, coloured by language
+   COLOUR white ground, Prussian blue band #12325e, vermilion marker #c8402a, slate support
+   TYPE Noto Serif KR 700 display + Noto Sans KR text
+   LAYOUT name band with timeline beneath, section links, then two-column sections; phone stacks */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1420);--ink:light-dark(#14181f,#e7ebf2);--mute:light-dark(#566070,#9aa6b8);--band:light-dark(#12325e,#0f2747);--bandink:#f3f6fb;--rule:light-dark(#dde2ea,#25324a);--ko:light-dark(#12325e,#8fb3f0);--en:light-dark(#c8402a,#ff8a6f);--fr:light-dark(#7a8698,#b9c3d2);--panel:light-dark(#f4f6f9,#131d2d)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans KR",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.band{padding-block:clamp(28px,4vw,52px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1160px;margin:0 auto}
+header.band{background:var(--band);color:var(--bandink);padding-bottom:0}
+.top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap}
+h1{font:700 clamp(36px,5vw,52px)/1.05 "Noto Serif KR",Georgia,serif;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h1 .alt{display:block;font-size:.46em;font-weight:600;margin-top:10px;opacity:.85;letter-spacing:0}
+.role{margin:14px 0 0;font-size:17px;max-width:62ch}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+button.btn{background:transparent;font:inherit;cursor:pointer}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1px solid rgba(255,255,255,.45);border-radius:6px;text-decoration:none;font-weight:500;color:var(--bandink)}
+.btn:hover,.btn:focus-visible{background:rgba(255,255,255,.12);outline:2px solid #fff;outline-offset:2px}
+.lang{display:flex;border:1px solid rgba(255,255,255,.45);border-radius:6px;overflow:hidden}
+.lang button{all:unset;cursor:pointer;min-width:56px;min-height:44px;text-align:center;font-weight:700;font-size:14px;color:var(--bandink)}
+.lang button[aria-pressed=true]{background:var(--bandink);color:#12325e}
+.lang button:focus-visible{outline:2px solid #fff;outline-offset:-4px}
+.tl{margin-top:clamp(24px,3vw,36px);background:var(--bg);border-radius:10px 10px 0 0;padding:20px clamp(12px,2vw,24px) 8px}
+.tl h2{margin:0;font-size:17px;font-weight:700;color:var(--ink)}
+.key{display:flex;flex-wrap:wrap;gap:6px 18px;margin:6px 0 0;padding:0;list-style:none;font-size:14px;color:var(--mute)}
+.key i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:6px;vertical-align:-1px}
+.fig{position:relative;min-height:240px}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+svg text{font:13px "Noto Sans KR",sans-serif;fill:var(--mute);paint-order:stroke;stroke:var(--bg);stroke-width:4px}
+nav.scroll{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--rule);display:flex;gap:4px;overflow-x:auto;padding:0 max(5vw,16px)}
+nav.scroll a{flex:none;display:inline-flex;align-items:center;min-height:48px;padding:0 12px;text-decoration:none;font-weight:500;font-size:15px;color:var(--mute)}
+nav.scroll a:hover,nav.scroll a:focus-visible{color:var(--ink);outline:none;box-shadow:inset 0 -3px 0 var(--en)}
+h2.sec{font:700 clamp(26px,3vw,32px)/1.15 "Noto Serif KR",Georgia,serif;letter-spacing:-.01em;margin:0 0 18px}
+h3.sub{font-size:18px;margin:28px 0 8px}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.tags li{border:1px solid var(--rule);background:var(--panel);border-radius:999px;padding:6px 14px;font-weight:500}
+.rows{list-style:none;margin:0;padding:0}
+.rows li{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:0 16px;padding:10px 0;border-top:1px solid var(--rule)}
+.rows .d{color:var(--mute);font-variant-numeric:tabular-nums;white-space:nowrap}
+.year{display:grid;grid-template-columns:5em minmax(0,1fr);gap:0 20px;border-top:1px solid var(--rule);padding-block:14px}
+.year>h4{margin:0;font:700 22px/1.3 "Noto Serif KR",Georgia,serif;color:var(--ko)}
+.pubs{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.pubs li{padding-left:16px;position:relative}
+.pubs li::before{content:"";position:absolute;left:0;top:.62em;width:8px;height:8px;border-radius:50%;background:var(--c)}
+.t{font-weight:700}
+.o{display:block}
+.m{color:var(--mute);font-size:15px}
+.tag{display:inline-block;font-size:13px;border:1px solid var(--rule);border-radius:4px;padding:0 6px;margin-left:6px;color:var(--mute);white-space:nowrap;font-weight:400}
+.filt{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
+.filt button{font:inherit;font-size:15px;min-height:44px;padding:0 14px;border-radius:999px;border:1px solid var(--rule);background:var(--bg);color:var(--ink);cursor:pointer}
+.filt button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.filt button:focus-visible{outline:2px solid var(--en);outline-offset:2px}
+details{border-top:1px solid var(--rule);padding-top:12px;margin-top:16px}
+summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center}
+.cols{columns:2 22em;column-gap:40px;margin:8px 0 0;padding:0;list-style:none}
+.cols li{break-inside:avoid;padding:4px 0}
+.cols.one{columns:auto}
+.cols.one li{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:12px}
+.cols.one li .d{color:var(--mute);font-variant-numeric:tabular-nums;white-space:nowrap}
+footer{border-top:1px solid var(--rule);font-size:14px;color:var(--mute)}
+[data-l=ko]{display:none}
+html[lang=ko] [data-l=en]{display:none}
+html[lang=ko] [data-l=ko]{display:revert}
+@media(max-width:760px){.grid2{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.year{grid-template-columns:minmax(0,1fr)}.year>h4{margin-bottom:8px}.rows li{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<header class="band">
+ <div class="wrap">
+  <div class="top">
+   <div>
+    <h1><span data-l="en">Lee Hyang Marina</span><span data-l="ko">이향</span><span class="alt"><span data-l="en">이향</span><span data-l="ko">Lee Hyang Marina</span></span></h1>
+    <p class="role"><span data-l="en">Professor, Department of French Language and Literature, Hankuk University of Foreign Studies (HUFS), South Korea</span><span data-l="ko">한국외국어대학교 프랑스어학부 교수</span></p>
+    <div class="links"><a class="btn" href="https://scholar.google.com/citations?user=cShLeSwAAAAJ" rel="me">Google Scholar</a><a class="btn" href="https://orcid.org/0000-0002-0025-177X" rel="me">ORCID</a><a class="btn" href="mailto:leehyang@hufs.ac.kr" target="_blank" rel="noopener">leehyang@hufs.ac.kr</a><button class="btn" type="button" id="cp-mail" aria-label="Copy email address"><span data-l="en">Copy</span><span data-l="ko">복사</span></button></div>
+   </div>
+   <div class="lang" role="group" aria-label="Language">
+    <button id="b-en" type="button" data-set="en" aria-pressed="true">EN</button>
+    <button id="b-ko" type="button" data-set="ko" aria-pressed="false">한국어</button>
+   </div>
+  </div>
+  <section class="tl" aria-labelledby="tl-h">
+   <h2 id="tl-h"><span data-l="en">Journal articles by year</span><span data-l="ko">연도별 학술논문</span> <span class="m" id="tl-n"></span></h2>
+   <ul class="key">
+    <li><i style="background:var(--en)"></i><span data-l="en">English</span><span data-l="ko">영어</span></li>
+    <li><i style="background:var(--fr)"></i><span data-l="en">French</span><span data-l="ko">프랑스어</span></li>
+    <li><i style="background:var(--ko)"></i><span data-l="en">Korean</span><span data-l="ko">한국어</span></li>
+   </ul>
+   <div class="fig"><svg id="tl" role="img" aria-label="Timeline of journal articles"></svg></div>
+  </section>
+ </div>
+</header>
+<nav class="scroll" aria-label="Sections">
+ <a href="#profile"><span data-l="en">Profile</span><span data-l="ko">소개</span></a>
+ <a href="#articles"><span data-l="en">Articles</span><span data-l="ko">학술논문</span></a>
+ <a href="#teaching"><span data-l="en">Teaching</span><span data-l="ko">강의</span></a>
+ <a href="#books"><span data-l="en">Books &amp; translations</span><span data-l="ko">저서·역서</span></a>
+ <a href="#talks"><span data-l="en">Presentations</span><span data-l="ko">학술 발표</span></a>
+ <a href="#awards"><span data-l="en">Awards</span><span data-l="ko">수상</span></a>
+ <a href="#interpreting"><span data-l="en">Interpreting</span><span data-l="ko">통역 경력</span></a>
+</nav>
+
+<section class="band" id="profile">
+ <div class="wrap grid2">
+  <div>
+   <h2 class="sec"><span data-l="en">Research interests</span><span data-l="ko">연구 분야</span></h2>
+   <ul class="tags">
+    <li><span data-l="en">History of interpreting</span><span data-l="ko">통역의 역사</span></li>
+    <li><span data-l="en">Translation and interpreting ethics</span><span data-l="ko">통번역 윤리</span></li>
+    <li><span data-l="en">Interpreting for refugees</span><span data-l="ko">난민통역</span></li>
+    <li><span data-l="en">Institutionalization of Translation and Interpreting Studies</span><span data-l="ko">통번역학의 제도화</span></li>
+    <li><span data-l="en">Philosophy of translation</span><span data-l="ko">번역철학</span></li>
+   </ul>
+   <h3 class="sub"><span data-l="en">Education</span><span data-l="ko">학력</span></h3>
+   <ul class="rows">
+    <li><span class="d">2006</span><span><span data-l="en">Ph.D. in Translation Studies, Graduate School of Interpretation and Translation, HUFS. Dissertation: 번역물 감수의 심층분석을 통한 번역교육 응용방안 연구 [Translation revision and its pedagogic application]</span><span data-l="ko">한국외국어대학교 통역번역대학원 통역번역학 박사. 학위논문: 「번역물 감수의 심층분석을 통한 번역교육 응용방안 연구」</span></span></li>
+    <li><span class="d">1997</span><span><span data-l="en">M.A. in Translation, Graduate School of Interpretation and Translation, HUFS</span><span data-l="ko">한국외국어대학교 통역대학원 한불과 졸업</span></span></li>
+    <li><span class="d">1996</span><span><span data-l="en">Certificat de méthodologie de traduction, École Supérieure d’Interprètes et de Traducteurs (ESIT), France; French government scholarship, 1995–1996</span><span data-l="ko">파리 통번역대학원(ESIT) 번역학부 (프랑스 정부 장학생, 1995–1996)</span></span></li>
+    <li><span class="d">1994</span><span><span data-l="en">B.A. in French Studies, HUFS</span><span data-l="ko">한국외국어대학교 불어과 졸업</span></span></li>
+   </ul>
+  </div>
+  <div>
+   <h2 class="sec"><span data-l="en">Positions</span><span data-l="ko">경력</span></h2>
+   <ul class="rows">
+    <li><span class="d">2013–</span><span><span data-l="en">Professor, Department of French Language and Literature, Hankuk University of Foreign Studies</span><span data-l="ko">한국외국어대학교 프랑스어학부 교수</span></span></li>
+    <li><span class="d">2009–2011</span><span><span data-l="en">Research Professor, Korea University BK21 Translation Critic Training Program</span><span data-l="ko">고려대학교 불어불문과 BK21 번역비평가양성사업단 연구교수</span></span></li>
+    <li><span class="d">1999–2013</span><span><span data-l="en">Lecturer, Graduate School of Interpretation and Translation and Department of French, HUFS (translation, consecutive and simultaneous interpreting)</span><span data-l="ko">한국외국어대학교 통번역대학원 및 프랑스어과에서 번역·순차통역·동시통역 강의</span></span></li>
+    <li><span class="d">1999–2004</span><span><span data-l="en">Full-time Researcher, Translation Division, BK21 Interpretation and Translation Project, Graduate School of Interpretation and Translation, HUFS</span><span data-l="ko">한국외국어대학교 통역번역대학원 BK21 통역번역특화사업단 번역부 상임연구원</span></span></li>
+    <li><span class="d">1997–2013</span><span><span data-l="en">French–Korean conference interpreter</span><span data-l="ko">국제회의 통역사 (한국어·프랑스어)</span></span></li>
+   </ul>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="articles" style="padding-top:0">
+ <div class="wrap">
+  <h2 class="sec"><span data-l="en">Journal articles</span><span data-l="ko">학술논문</span></h2>
+  <div class="filt" role="group" aria-label="Filter by language" id="filt"></div>
+  <div id="list"></div>
+ </div>
+</section>
+
+<section class="band" id="teaching" style="padding-top:0">
+ <div class="wrap">
+  <h2 class="sec"><span data-l="en">Teaching</span><span data-l="ko">강의</span></h2>
+  <div>
+   <div>
+    <h3 class="sub" style="margin-top:0"><span data-l="en">Graduate School of Interpretation and Translation, HUFS</span><span data-l="ko">한국외국어대학교 통번역대학원</span></h3>
+    <ul class="rows" id="teach-g"></ul>
+    <h3 class="sub"><span data-l="en">Graduate School, HUFS</span><span data-l="ko">한국외국어대학교 일반대학원</span></h3>
+    <ul class="rows" id="teach-d"></ul>
+    <h3 class="sub"><span data-l="en">Undergraduate courses, Department of French Language and Literature, HUFS</span><span data-l="ko">한국외국어대학교 학부 (프랑스어학부)</span></h3>
+    <ul class="rows" id="teach-u"></ul>
+    <h3 class="sub"><span data-l="en">Graduate School of Interpretation and Translation, Ewha Womans University</span><span data-l="ko">이화여자대학교 통역번역대학원</span></h3>
+    <ul class="rows" id="teach-e"></ul>
+    <h3 class="sub"><span data-l="en">Graduate School, Dongguk University</span><span data-l="ko">동국대학교 대학원</span></h3>
+    <ul class="rows" id="teach-dg"></ul>
+    <h3 class="sub"><span data-l="en">Korea University</span><span data-l="ko">고려대학교</span></h3>
+    <ul class="rows" id="teach-k"></ul>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="books" style="padding-top:0">
+ <div class="wrap">
+  <div>
+   <h2 class="sec"><span data-l="en">Books and edited volumes</span><span data-l="ko">저서·편서</span></h2>
+   <ul class="rows" id="books-l"></ul>
+  </div>
+  <div>
+   <h2 class="sec"><span data-l="en">Translations into Korean</span><span data-l="ko">역서</span></h2>
+   <ul class="rows" id="trans-l"></ul>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="talks" style="padding-top:0">
+ <div class="wrap">
+  <h2 class="sec"><span data-l="en">Presentations</span><span data-l="ko">학술 발표</span></h2>
+  <ul class="rows" id="talks-l"></ul>
+ </div>
+</section>
+
+<section class="band" id="awards" style="padding-top:0">
+ <div class="wrap">
+   <h2 class="sec"><span data-l="en">Awards</span><span data-l="ko">수상</span></h2>
+   <ul class="rows">
+    <li><span class="d">2014</span><span><span data-l="en">“Outstanding Title Selected for E-book Publishing”, Publication Industry Promotion Agency of Korea, for 번역학과 번역철학 [Translation Studies and translation philosophy]</span><span data-l="ko">한국출판문화산업진흥원 우수 전자책 선정, 『번역학과 번역철학』</span></span></li>
+    <li><span class="d">2014</span><span><span data-l="en">HUFS Teaching Award (HUFS 강의상)</span><span data-l="ko">한국외국어대학교 HUFS 강의상</span></span></li>
+    <li><span class="d">2010</span><span><span data-l="en">“Outstanding Academic Title of the Year”, The National Academy of Sciences, Republic of Korea, for the Korean translation of Antoine Berman’s L’Épreuve de l’étranger</span><span data-l="ko">대한민국학술원 우수학술도서, 『낯선 것으로부터 오는 시련』 (앙트완 베르만 저, 공역)</span></span></li>
+    <li><span class="d">2009</span><span><span data-l="en">HUFS Teaching Award (HUFS 강의상)</span><span data-l="ko">한국외국어대학교 HUFS 강의상</span></span></li>
+   </ul>
+ </div>
+</section>
+
+<section class="band" id="interpreting" style="padding-top:0">
+ <div class="wrap">
+  <h2 class="sec"><span data-l="en">Conference interpreting experience</span><span data-l="ko">주요 통역 경력</span></h2>
+    <h3 class="sub"><span data-l="en">Summits and heads of state</span><span data-l="ko">정상회담 및 대통령 통역</span></h3>
+  <ul class="cols one" id="interp-top"></ul>
+  <h3 class="sub"><span data-l="en">Other interpreting experience</span><span data-l="ko">기타 통역 경력</span></h3>
+  <ul class="cols one" id="interp-l"></ul>
+ </div>
+</section>
+
+<footer class="band">
+ <div class="wrap">
+  <span data-l="en">Contact: leehyang@hufs.ac.kr. Sources: Google Scholar profile (10 December 2026); the researcher’s own publication list (November 2026), Korean CV (2021) and English CV (2015); research institute application (December 2026). English titles in square brackets or beneath Korean originals are those given in these sources; romanised journal and co-author names are transliterations. Last updated 10 December 2026.</span><span data-l="ko">연락처: leehyang@hufs.ac.kr. 출처: Google Scholar 프로필(2026. 12. 10.), 연구자 본인의 논문목록(2026. 11.), 국문 이력서(2021), 영문 이력서(2015), 연구소 설립신청서(2026. 12.). 영문 제목은 위 자료에 있는 것만 적었으며, 학술지명과 공저자명의 로마자 표기는 음역입니다. 최종 수정 2026년 12월 10일.</span>
+ </div>
+</footer>
+
+<script>
+{
+const J={jts:["번역학연구","The Journal of Translation Studies"],ti:["통역과 번역","Interpretation and Translation"],tic:["국제회의 통역과 번역","Translation and Interpretation"],ref:["프랑스학연구","Revue d’Études Franco-Coréennes"],sce:["프랑스어문교육","Société Coréenne d’Enseignement de Langue et Littérature Françaises"],jiti:["통번역학연구","Journal of Interpretation & Translation Institute"],jite:["통번역교육연구","The Journal of Interpretation and Translation Education"],dd:["대동철학","Journal of the Daedong Philosophical Association"],cfaf:["프랑스문화예술연구","Études de la Culture Française et des Arts en France"],fls:["외국문학연구","Foreign Literature Studies"],ie:["인문언어","Lingua Humanitatis"],dsi:["동서인문","Dongseo Inmun"],is21:["인문사회 21","Inmunsahoe 21"],tir:["","T&I Review"],fil:["","Filozofia"],babel:["","Babel"],forum:["","FORUM"],persp:["","Perspectives"],pt:["","Philosophy Today"],meta:["","Meta"],ksci:["한국통역번역학회 창립 15주년 기념 학술대회","KSCI 15th Anniversary Conference"],iti:["논문집 (한국외국어대학교 통역번역연구소)","Interpretation & Translation Institute, HUFS"]};
+// [year, lang, original title, English title or "", authors (ko), authors (en), journal key, vol/pages, index, doi]
+const P=[
+[2026,"ko","역사, 통역, 그리고 숨은 행위자: 통번역학이 역사학에 묻다","Historical Studies, interpreting, and hidden actors: TIS in dialogue with Historical Studies","김태우, 이향","T. Kim, H. Lee","ti","28(3), 59–81","KCI","10.20305/it202603059081"],
+[2026,"ko","통역사의 능동성에 대한 철학적 고찰: 리쾨르와 아렌트를 중심으로","Interpreter agency through the philosophical lens of Ricœur and Arendt","윤성우, 이향","S. W. Yun, H. Lee","jts","27(2), 145–165","KCI","10.15749/jts.2026.27.2.005"],
+[2025,"ko","콰이강의 조선인 통역사","Korean interpreters on the River Kwai","이향","H. Lee","ie","27(2), 35–56","KCI","10.16945/inahsl.27.2.35"],
+[2025,"ko","통역사의 중립성(Neutrality): ‘해석(interpretation)’과 ‘개입(intervention)’을 중심으로","The neutrality of interpreters: Deconstructing the concepts of interpretation and intervention","이향, 윤성우","H. Lee, S. W. Yun","dsi","27, 5–27","KCI","10.22856/jewh.2025.27.5"],
+[2024,"ko","도쿄 전범재판(1946)에서는 왜 동시통역이 사용되지 못했나?","Why simultaneous interpreting was never used in the Tokyo Trials (1946)","이향","H. Lee","ie","26(2), 87–109","KCI"],
+[2023,"ko","대전환 시대, 번역학의 지속가능성","Translation Studies in an era of transformation: Ensuring a sustainable future","이향, 남원준, 이형진","H. Lee, W. J. Nam, H. J. Lee","jts","24(4), 267–298","KCI","10.15749/jts.2023.24.4.009"],
+[2023,"ko","뉘른베르크 법정의 동시통역사","Simultaneous interpreters at the Nuremberg Trials","이향","H. Lee","ie","25(2), 83–105","KCI","10.16945/inahsl.25.2.4"],
+[2023,"ko","회의통역은 어떻게 통역학의 화두가 되었나","How conference interpreting rose to prominence in Interpreting Studies","이향","H. Lee","tir","13(1), 63–80","KCI","10.22962/TNIRVW.2023.13.1.003"],
+[2022,"ko","난민통역의 쟁점들","Interpreting for asylum seekers: Issues and perspectives","이향","H. Lee","jts","23(2), 9–28","KCI","10.15749/jts.2022.23.2.001"],
+[2021,"ko","샤론 최, 아바타가 아닌 파트너","Sharon Choi and the interpreter as partner, not avatar","이향","H. Lee","ie","23(1), 33–53","KCI","10.16945/202123133"],
+[2021,"en","Applying Arendt to translation discourse","","윤성우, 이향","S. W. Yun, H. Lee","fil","76(2), 125–136","A&HCI"],
+[2020,"en","How can we improve the codes of ethics for translators?","","윤성우, 이향","S. W. Yun, H. Lee","babel","66(4–5), 706–718","A&HCI"],
+[2020,"en","A comparison between the professional backgrounds of translation scholars in South Korea and Europe","","이향, 최은실, 조혜진","H. Lee, E. S. Choi, H. J. Cho","forum","18(1), 45–67","SCOPUS"],
+[2019,"ko","번역학의 개념도 그리기: Translation Studies Bibliography와 Handbook of Translation Studies를 중심으로","A conceptual map of Translation Studies","이향","H. Lee","jts","20(2), 131–151","KCI","10.15749/jts.2019.20.2.006"],
+[2019,"en","The past and future of translation studies in South Korea","","이향, 남원준","H. Lee, W. J. Nam","persp","27(3), 419–430","A&HCI"],
+[2018,"ko","번역윤리 담론의 패러다임 변화","A paradigm shift in the discourse on translation ethics","윤성우, 이향","S. W. Yun, H. Lee","jts","19(5), 77–95","KCI"],
+[2018,"ko","통번역사의 직업윤리","Code of ethics for translators and interpreters","이향","H. Lee","ti","20(2), 145–161","KCI"],
+[2018,"ko","번역테크놀로지, 번역, 번역교육","Translation technology, translation, translation teaching","이향","H. Lee","is21","9(1), 607–620","KCI","10.22143/HSS21.9.1.1"],
+[2017,"ko","누가 번역학을 연구하는가?: 국내 번역학 연구자 프로필 연구","Who conducts research in translation studies in Korea?","이향, 최은실, 조혜진","H. Lee, E. S. Choi, H. J. Cho","ti","19(3), 111–135","KCI","10.20305/it201703111135"],
+[2017,"ko","번역윤리 논쟁: 베이커(Baker) vs 핌(Pym)을 중심으로","Ethical issues in Translation Studies","이향","H. Lee","jts","18(3), 207–226","KCI"],
+[2016,"ko","학부 번역교육의 목표: 쟁점과 제안","L’enseignement de la traduction au niveau universitaire : enjeux et propositions","이향","H. Lee","sce","55, 117–136","KCI"],
+[2015,"ko","권리담론에서 책임담론으로: 커뮤니티 통역을 중심으로","Community interpreting: The key to shifting translation discourse from right to responsibility","이향","H. Lee","jts","16(3), 229–246","KCI"],
+[2015,"en","Ricoeur and the Paris School: An imaginary encounter on the notion of interpretation","","윤성우, 이향","S. W. Yun, H. Lee","fil","70(4), 282–294","A&HCI"],
+[2015,"en","Mapping Translation Studies in Korea: Using the Holmes map of Translation Studies","","이향","H. Lee","forum","13(1), 65–86",""],
+[2014,"ko","제2외국어권 학부에서의 번역교육: 쟁점과 제언","Issues and recommendations on teaching translation at the undergraduate level","이향","H. Lee","sce","47, 65–82","KCI"],
+[2014,"ko","번역학의 영어화에 관한 고찰: 스넬 혼비(Snell-Hornby)를 중심으로","Some reflections on the Anglicization of Translation Studies: On the basis of Snell-Hornby’s view","이향","H. Lee","jts","15(3), 233–252","KCI"],
+[2013,"ko","프랑스학과 프랑스 번역학, 어떻게 만날 것인가","Where do French Studies and French Translation Studies intersect?","이향, 윤성우","H. Lee, S. W. Yun","ref","66, 245–264","KCI"],
+[2013,"ko","번역학 어떻게 연구할 것인가: 연구방법론적 전환의 필요성","Research methodology in Translation Studies","이향","H. Lee","ti","15(1), 145–162","KCI"],
+[2013,"ko","경험적 연구 vs 개념적 연구","Empirical research vs conceptual research","이향","H. Lee","ksci","189–200","Proceedings"],
+[2013,"en","Hermeneutic turn in Antoine Berman’s philosophy of translation: The influence of Heidegger and Ricoeur","","윤성우, 이향","S. W. Yun, H. Lee","fil","68(3), 205–219","A&HCI"],
+[2012,"en","Ricoeur & Berman: The encounter between hermeneutics and translation studies","","이향, 윤성우","H. Lee, S. W. Yun","pt","56(1), 16–25","A&HCI"],
+[2012,"ko","인간 조건으로서의 번역의 필연성과 번역윤리","Translation as an inevitable part of the human condition, and translation ethics","윤성우, 이향","S. W. Yun, H. Lee","dd","58, 87–101","KCI"],
+[2011,"ko","번역인식론적 접근: 프랑스 번역철학자 라드미랄을 중심으로","Translation Studies by Jean-René Ladmiral: Toward an epistemological approach","윤성우, 이향","S. W. Yun, H. Lee","jts","12(4), 99–118","KCI"],
+[2011,"ko","학부에서의 실용번역 교육에 대한 고찰: 프랑스어문학과에서의 실용번역 교육을 중심으로","Considerations for pragmatic translation education at undergraduate level","이향","H. Lee","ti","13(2), 167–186","KCI"],
+[2011,"ko","국내 번역학 연구 경향에 관한 일 고찰: 「통번역학 연구」 게재 논문의 분류를 중심으로","How to classify Translation Studies?","이향","H. Lee","jiti","15, 341–362","KCI"],
+[2011,"ko","스코포스 이론과 해석 이론: 공통점과 차이점에 대한 고찰","Skopos theory and Interpretive theory: Similarities and differences","이향","H. Lee","jite","9(1), 185–206","KCI candidate"],
+[2011,"en","Antoine Berman’s philosophical reflections on language and translation: The possibility of translating without Platonism","","이향, 윤성우","H. Lee, S. W. Yun","fil","66(4), 336–346","A&HCI"],
+[2011,"ko","번역학과 메타담론","Translation Studies and meta-discussion","이향","H. Lee","jts","12(1), 191–210","KCI"],
+[2010,"fr","Peut-on parler d’une filiation des ciblistes en France ?","","이향","H. Lee","forum","8(2), 31–45",""],
+[2010,"ko","번역품질평가의 현황과 과제","Translation quality assessment: Review and suggestions","이향","H. Lee","jts","11(2), 107–125","KCI"],
+[2009,"ko","번역학은 설명의 과학인가?: 체스터먼(Chesterman)에 대한 비판적 논의를 중심으로","Should the study of translation be the science of explanation?","윤성우, 이향","S. W. Yun, H. Lee","ti","11(2), 111–129","KCI"],
+[2009,"ko","제2외국어문학과의 위기와 번역학의 잠재성: 불문과 대학원을 위한 번역학 교과과정 개발","Curriculum of Translation Studies in graduate school of French language and literature","정혜용, 이향","H. Y. Jeong, H. Lee","jite","7(2), 49–80","KCI candidate"],
+[2009,"fr","De Berman à Venuti : approches postcoloniales sur la traduction","","윤성우, 이향","S. W. Yun, H. Lee","forum","7(1), 203–221",""],
+[2009,"ko","해석이론의 특징과 한계","Main concepts and limits of the Interpretive Theory of Translation","이향","H. Lee","jts","10(1), 121–140","KCI"],
+[2008,"ko","비네와 다블네의 『불어와 영어의 비교문체론』: 그 의미와 한계","Vinay and Darbelnet’s Comparative Stylistics of French and English: Significance and limitations","이향","H. Lee","ref","45, 77–95","KCI candidate"],
+[2008,"fr","La philosophie de la traduction : de Schleiermacher à Ricoeur","","윤성우, 이향","S. W. Yun, H. Lee","forum","6(1), 179–192",""],
+[2008,"ko","베르만의 형태(Lettre) 개념 속에 드러난 번역가의 정체성","Identity of the translator in Berman’s concept of “lettre”","이향","H. Lee","cfaf","23, 429–450","KCI"],
+[2007,"ko","베르만 vs 핌: 번역윤리를 바라보는 서로 다른 관점","Berman vs Pym on translation ethics","이향, 윤성우","H. Lee, S. W. Yun","ref","41, 67–87","KCI"],
+[2007,"ko","Snell-Hornby를 중심으로 살펴본 번역학에서의 학제성 개념 고찰","Interdisciplinarity in Translation Studies","이향","H. Lee","ti","9(1), 55–72","KCI"],
+[2006,"en","Translator training: Beyond the dichotomy of theory vs. practice","","이향","H. Lee","forum","4(2), 41–51",""],
+[2006,"ko","번역능력이란 무엇인가?","How to define translation competence?","이향","H. Lee","tic","8(1), 177–193","KCI candidate"],
+[2006,"fr","Révision : définition et paramètres","","이향","H. Lee","meta","51(2), 410–419","A&HCI"],
+[2004,"ko","번역물 감수기준의 변천 고찰","Evolution of revision parameters","이향","H. Lee","ti","6(2), 59–80","KCI candidate"],
+[2004,"ko","출판 번역 현황에 대한 연구: 편집자 면접 조사를 바탕으로","The process of translation for book publication","이향, 이상원","H. Lee, S. W. Lee","jts","5(1), 133–144","KCI candidate"],
+[2003,"ko","번역물 감수(revision)의 정의","Definition of translation revision","이향","H. Lee","ti","5(1), 163–181","KCI candidate"],
+[2002,"ko","번역 품질평가에 관한 小考","A study on quality assessment criteria in English–Korean translation","장현주, 이향, 이상원, 성초림, 김진아","H. J. Jang, H. Lee, S. W. Lee, C. L. Sung, J. A. Kim","fls","11","KCI candidate"],
+[2001,"ko","국내 공공기관의 번역현황","","이향 외","H. Lee et al.","jts","2(2), 57–107","KCI"],
+[2001,"ko","번역교육현장에서의 번역물 품질평가: 한국외대 통역번역대학원 교강사 설문을 중심으로","Evaluation of translation quality in translation education","성초림, 이상원, 이향, 장현주","C. L. Sung, S. W. Lee, H. Lee, H. J. Jang","jts","2(2), 37–55","KCI"],
+[2000,"ko","번역물의 품질과 품질평가의 필요성에 관한 고찰","","이향","H. Lee","iti","4, 163–184",""]
+];
+const BOOKS=[
+["2019","Translating and Interpreting in Korean Contexts: Engaging with Asian and Western Others","H. Lee & S. W. Yun (Eds.). Routledge. Includes H. Lee & S. W. Yun, “Philosophical and conceptual research on translation in Korea”, 203–218","이향·윤성우 편. Routledge. 수록: 「Philosophical and conceptual research on translation in Korea」, 203–218쪽"],
+["2013","번역학과 번역철학 [Translation Studies and translation philosophy]","Co-authored. HUFS Press","공저. 한국외국어대학교 출판부"],
+["2013","통번역학 연구 현황과 향후 전망 1","Chapter: 번역학 어떻게 연구할 것인가 [Research methodology in Translation Studies], 71–92. H. J. Jeong (Ed.). Hankookmunhwasa","정호정 외. 한국문화사. 집필: 「번역학 어떻게 연구할 것인가」, 71–92쪽"],
+["2012","번역에서 번역학으로 [From translation to Translation Studies]","Cheolhakgwa Hyeonsilsa","철학과현실사"],
+["2008","번역이란 무엇인가 [What is translation?]","Sallim Books","살림"],
+["2007","번역물 감수와 번역교육 [Translation revision and translator training]","Korean Studies Information","한국학술정보"]
+];
+const TRANS=[
+["2011","번역과 문자","Antoine Berman, La Traduction et la lettre ou l’Auberge du lointain (1991). With S. W. Yun. Cheolhakgwa Hyeonsilsa","앙트완 베르만 저, 윤성우·이향 공역. 철학과현실사"],
+["2009","낯선 것으로부터 오는 시련","Antoine Berman, L’Épreuve de l’étranger (1984). With S. W. Yun. Cheolhakgwa Hyeonsilsa","앙트완 베르만 저, 윤성우·이향 공역. 철학과현실사"],
+["2006","번역론: 번역에 관한 철학적 성찰","Paul Ricoeur, Sur la traduction (2004). With S. W. Yun. Cheolhakgwa Hyeonsilsa","폴 리쾨르 저, 윤성우·이향 공역. 철학과현실사"],
+["2005","통번역과 등가","M. Lederer & F. Israël, Identité, altérité, équivalence ? La traduction comme relation (2002). Hankookmunhwasa","한국문화사"],
+["2003","전문번역 어떻게 가르칠 것인가","Christine Durieux. Co-translated. Korea University Press","크리스틴 듀리유 저, 공역. 고려대학교 출판부"],
+["2000","착한 미개인 동양의 현자","Frédéric Boulesteix. Cheongnyeonsa","프레데릭 불레스텍스 저. 청년사"],
+["1997","필레의 사랑을 위하여","Christian Jacq. Yeongeon","크리스티앙 자크 저. 영언출판사"]
+];
+const TALKS=[
+["2024","난민통역, 무엇이 문제인가","","Summer workshop, 난민연구네트워크","난민연구네트워크 하계 워크숍"],
+["2022","난민통역의 쟁점들","","7th regular seminar, 경계너머 research group, HUFS, 19 October","〈경계너머〉 제7회 정례세미나, 10월 19일"],
+["2021","난민통역, 누구의 문제인가?","","Founding workshop, 경계너머 research group, HUFS","〈경계너머〉 창립 워크숍"],
+["2015","커뮤니티 통역, 윤리, 그리고 책임","Community interpreting, ethics and responsibility","Korean Association of Translation Studies (KATS) Spring Conference, proceedings 248–253","한국번역학회 춘계 학술대회, 발표집 248–253쪽"],
+["2014","제2외국어권 학부에서의 번역교육: 쟁점과 제언","Issues and recommendations on teaching translation at the undergraduate level","Joint Conference, Société Coréenne d’Enseignement de Langue et Littérature Françaises, proceedings 81–93","한국프랑스어문교육학회 연합학술대회, 발표집 81–93쪽"],
+["2014","프랑스번역학","French Translation Studies","Korean Society for Translation Criticism Conference, proceedings 13–15","한국번역비평학회 학술대회, 발표집 13–15쪽"],
+["2013","경험적 연구와 개념적 연구: 의미와 한계","Empirical research vs conceptual research","KSCI 15th Anniversary Conference, proceedings 189–202","한국통역번역학회 창립 15주년 기념 학술대회, 발표집 189–202쪽"],
+["2007","번역가의 정체성: 스코포스(skopos), 형태의(lettre), 협력(Cooperation)을 중심으로","Identity of translation: Skopos, lettre and cooperation","Winter Symposium, Korean Society for Translation Criticism, proceedings 74–87","한국번역비평학회 동계 심포지엄, 발표집 74–87쪽"],
+["2007","번역학에서의 학제간 협력의 가능성","Interdisciplinarity in translation studies","9th Conference, Korean Society of Conference Interpretation, proceedings 1–5","한국국제회의통역학회 제9회 학술대회, 발표집 1–5쪽"],
+["2006","번역물 감수의 번역교육 응용방안","Translation revision and translator training","8th Conference, Korean Society of Conference Interpretation, proceedings 1–7","한국국제회의통역학회 제8회 학술대회, 발표집 1–7쪽"]
+];
+const INT_TOP=[["2015.11", "Economic Forum commemorating the state visit by François Hollande, President of France (simultaneous)", "프랑소아 올랑드(François Hollande) 프랑스 대통령 동시통역"], ["2011.08", "POSCO – Harold Martin, President of New Caledonia (consecutive)", "해롤드 마틴(Harold Martin) 뉴칼레도니아 주 대통령 수행통역"], ["2011.07", "Korea–DRC Business Forum during President Lee Myung-bak's visit to Africa (simultaneous)", "이명박 대통령 아프리카 순방 한–콩고 비즈니스 포럼 동시통역"], ["2009.11", "Korea–Senegal Summit (simultaneous)", "한–세네갈 정상회담 동시통역"], ["2009.04", "President of POSCO – Harold Martin, President of New Caledonia (consecutive)", "포스코 회장 – 해롤드 마틴(Harold Martin) 뉴칼레도니아 대통령 순차통역"], ["2008.11", "Harold Martin, President of New Caledonia – POSCO (simultaneous and consecutive)", "해롤드 마틴(Harold Martin) 뉴칼레도니아 대통령 – 포스코 동시 및 순차통역"], ["2008.10", "Abdoulaye Wade, President of the Republic of Senegal – Korea Land Corporation (consecutive)", "압둘라예 와데(Abdoulaye Wade) 세네갈 공화국 대통령 – 한국토지공사 순차통역"], ["2006.11", "Joseph Kabila, President of the Democratic Republic of the Congo – SK Group dinner (consecutive)", "조제프 카빌라(Joseph Kabila) 콩고민주공화국 대통령 – SK 그룹 만찬 순차통역"], ["2005.03", "Joseph Kabila, President of the Democratic Republic of the Congo – POSCO visit and luncheon (consecutive)", "조제프 카빌라(Joseph Kabila) 콩고민주공화국 대통령 포스코 산업시찰 및 오찬 통역"]];
+const INT_ALL=[["2012.06", "1st Korea–France Carbon Forum", "제1회 한불전탄소 포럼"], ["2012.05", "World Association of Chefs' Societies (WACS) Congress", "세계조리사협회 총회"], ["2012.04", "Expo 2012 Yeosu Steering Committee", "여수박람회 운영위원회"], ["2012.04", "General Assembly of the Changwon Educational Cities Association", "창원교육도시연합 총회"], ["2012.03", "UNEP International Partnership for Sustainable Tourism Meeting (simultaneous)", "UNEP 지속가능관광 국제파트너쉽 회의 동시통역"], ["2012.02", "Expo 2012 Yeosu, 3rd International Participants Meeting (simultaneous)", "여수박람회 제3차 참가국 회의 동시통역"], ["2012.02", "UNCCD Conference of the Parties (simultaneous)", "UNCCD 사막화방지 협약 당사국 회의 동시통역"], ["2011.12", "OECD International conference on industrial Tourism (simultaneous)", "OECD 산업관광 국제회의 동시통역"], ["2011.12", "WAPES Asia, Pacific and Europe regional conference (simultaneous)", "세계공공고용서비스협회(WAPES) 아시아·태평양·유럽 지역회의 동시통역"], ["2011.12", "Korea-France Electric Vehicle Seminar (simultaneous)", "한불 전기차 세미나 동시통역"], ["2011.12", "Sophie Marceau Interview (consecutive)", "소피 마르소 인터뷰 순차통역"], ["2011.11", "UNESCO Creative cities Network Conference (simultaneous)", "유네스코 창의도시 컨퍼런스 동시통역"], ["2011.11", "1st World Humanities Forum (simultaneous)", "세계인문학대회 동시통역"], ["2011.10", "10th UNCCD Conference of Parties (simultaneous)", "유엔사막화방지협약 제10차 당사국총회(UNCCD) 동시통역"], ["2011.10", "Korea-France Nuclear Energy Seminar (simultaneous)", "한국원자력문화재단 주최 세미나 동시통역"], ["2011.10", "High Level Forum on Global Geospatial Information Management (simultaneous)", "글로벌 공간정보를 위한 제1회 유엔주재 고위급 총회 동시통역"], ["2011.09", "OIE Global Conference on Rabies Control (simultaneous)", "OIE 광견병 국제회의 동시통역"], ["2011.09", "IAIS Annual Conference (simultaneous)", "국제보험감독자 협의회 동시통역"], ["2011.07", "10th Sommelier Competition (simultaneous)", "제10회 소믈리에 대회 동시통역"], ["2011.05", "27th IAPH World ports conference (simultaneous)", "국제항만협회 총회 동시통역"], ["2011.04", "Second International Planning Meeting for EXPO 2012 Yeosu Korea (simultaneous)", "여수엑스포 조직위원회 세미나 동시통역"], ["2011.03", "Seminar by Dominique Wolton, French Cultural Centre (consecutive)", "프랑스 문화원 주최 도미니크 볼통 세미나 순차통역"], ["2011.01", "Renault Samsung quality conference (simultaneous)", "르노삼성 Quality Conference 동시통역"], ["2011.01", "International Seminar on Game Content Development (simultaneous)", "게임컨텐츠 개발 국제 세미나 동시통역"], ["2010.12", "World Association of Public Employment Services (WAPES), Asia-Pacific and Europe regional workshop (simultaneous)", "세계공공서비스협회 아시아-태평양 유럽지역 워크숍 동시통역"], ["2010.12", "OECD Tourism Committee (simultaneous)", "OECD 관광위원회 동시통역"], ["2010.12", "International Seminar on Promoting Industrial Tourism (simultaneous)", "산업관광활성화를 위한 국제세미나 동시통역"], ["2010.12", "Seminar on Strengthening Korea–Africa Economic Cooperation (simultaneous)", "한-아프리카 경제협력 강화를 위한 세미나 동시통역"], ["2010.11", "Ungno LEE Museum International conference (simultaneous)", "이응로 미술관 주최 국제세미나 동시통역"], ["2010.11", "Korea-North Africa Water Management Forum (simultaneous)", "한-북아프리카 환경협력포럼 동시통역"], ["2010.11", "Cheil Industries corporate culture consulting (consecutive)", "제일모직 기업문화 컨설팅 순차통역"], ["2010.10", "UIFA Seoul Conference (simultaneous)", "세계여성건축가대회 동시통역"], ["2010.10", "Korea-Africa Industry Cooperation forum (simultaneous)", "한-아프리카 산업협력포럼 동시통역"], ["2010.09", "KOAFEC (Korea-Africa Economic cooperation conference) Ministerial conference (simultaneous)", "한-아프리카 경제협력회의(KOAFEC) 장관회의 동시통역"], ["2010.09", "Interview of Lionel Jospin, former Prime Minister of France, by the Chosun Ilbo (consecutive)", "리노넬 조스펭 프랑스 전 총리 조선일보 인터뷰 순차통역"], ["2010.09", "International strategy seminar for the safe hosting of the G20 Seoul summit (simultaneous)", "G20 정상회의 안전개최를 위한 국제전략세미나 동시통역"], ["2010.09", "LG life taste good championship (simultaneous)", "LG Life Tastes Good Championship 동시통역"], ["2010.08", "e-stars summit (simultaneous)", "2010 E Stars Summit 동시통역"], ["2010.07", "9th national concours for the best sommelier (simultaneous)", "제9차 소믈리에 대회 결선 동시통역"], ["2010.05", "Official visit by the Quebec Minister for International Relations (consecutive)", "퀘벡 국제부 장관 방한 순차 통역"], ["2010.05", "UNESCO Second World conference on Arts Education (simultaneous)", "유네스코 세계문화예술교육대회 동시통역"], ["2010.04", "International Symposium on Expo 2012 Yeosu Korea (simultaneous)", "여수 엑스포 전문가 회의 동시통역"], ["2010.02", "Meeting between the Minister of Urban Planning of Senegal and the President of Korea Land & Housing Corporation (consecutive)", "세네갈 국토부 장관- 토지주택공사 사장 면담 통역"], ["2009.10", "OECD Forum (simultaneous)", "OECD 포럼 동시통역"], ["2009.09", "International Archery Federation (FITA) Congress (simultaneous)", "세계양궁연맹 총회 동시통역"], ["2009.09", "Korea-Africa Industrial Cooperation Forum (simultaneous)", "한-아프리카 산업협력 포럼 동시통역"], ["2009.07", "International Academic Conference commemorating 61th Anniversary of Korean Constitution (simultaneous)", "제헌61주년 기념 국제학술대회 동시통역"], ["2009.05", "Gwanju Biennale Workshop (consecutive)", "광주 비엔날레 워크샵 순차통역"], ["2009.04", "KIET(Korea Institute for industrial economics & trade – Algeria (simultaneous)", "산업연구원(KIET) –알제리 심포지엄 동시통역"], ["2009.03", "Global Seoul Forum (simultaneous)", "글로벌 서울 포럼 동시통역"], ["2009.03", "World Road Association congress (simultaneous)", "세계도로협회 총회 동시통역"], ["2008.12", "KNEF(Korea Nuclear Energy Fondation) – CEA (Commisariat d’energie atomique) (consecutive)", "한국원자력문화재단-프랑스원자력폐기물전담청 순차통역"], ["2008.11", "UNESCO-ICPRCP (Intergovernmental Committee for Promoting the Return of Cultural Property to its Countries of Origin or its Restitution in case of Illicit Appropriation) (simultaneous)", "유네스코 문화재 반환 관련 동시통역"], ["2008.10", "The 5th KAIF-FAF Annual Seminar on Nuclear Industry (simultaneous)", "한불원자력세미나 동시통역"], ["2008.10", "Asia Social Dialogue Forum (simultaneous)", "아시아 사회적 대화 포럼 동시통역"], ["2008.09", "International Symposium of World Contitutional Courts (simultaneous)", "세계헌법재판소회의 동시통역"], ["2008.09", "French press delegation invited by LG Electronics (consecutive)", "LG전자 초청 프랑스 기자단 순차통역"], ["2008.08", "Matali Crasset Design Workshop (consecutive)", "디자인문화 아카데미 마탈리 크라세 워크샵 순차통역"], ["2008.07", "International Federation for Theatre Research conference (simultaneous)", "세계연극학회 동시통역"], ["2008.07", "KOICA training programme for senior civil servants of Senegal (consecutive)", "세네갈 고위공무원 KOICA 연수 순차통역"], ["2008.07", "International Symposium of FICC(International fderation of Camping and de Caravanning) (simultaneous)", "가평 세계캠핑캐라바닝대회 동시통역"], ["2008.06", "KOICA training programme for senior civil servants of Tunisia (consecutive)", "튀니지 고위공무원 KOICA 연수 순차통역"], ["2008.06–07", "ILO-CIS International Occupational Safety and Health Information Centre (simultaneous)", "국제 산업안전보건센터 연차총회 동시통역"], ["2008.05", "Amorepacific Corporate Culture consulting (consecutive)", "아모레퍼시픽 기업문화 컨설팅 순차통역"], ["2008.04", "Cartier Jewelry Exposition (simultaneous)", "카르티에 소장품전 동시통역"], ["2008.04", "World Customs Organization IT conference (simultaneous)", "세계관세총회 동시통역"], ["2008.04", "World Science Forum (simultaneous)", "WSF (World Science Forum) 동시통역"], ["2008.02", "Amorepacific Corporate Culture consulting (consecutive)", "아모레퍼시픽 기업문화 컨설팅 순차통역"], ["2008.01", "Korea-French Forum (simultaneous)", "제7차 한불포럼 동시통역"], ["2007.11", "Asia–Africa Literature Forum (simultaneous)", "전주 아시아 아프리카 문학포럼 동시통역"], ["2007.11", "Korea–French History Society, Hanyang University (simultaneous)", "한양대학교 한불역사학회 동시통역"], ["2007.11", "International Paralympic Committee, IPC World Congress (simultaneous)", "국제장애인올림픽 위원회(IPC)동시통역"], ["2007.10", "Amore Pacific Meeting (simultaneous)", "아모레퍼시픽 기업문화 컨설팅 순차통역"], ["2007.10", "United Cities and Local Governments (UCLG) – 2007 World Congress (simultaneous)", "세계지방자치단체연합(UCLG) 제주총회 동시통역"], ["2007.09", "Yeosu Expo Bidding Committee (simultaneous)", "여수박람회 동시통역"], ["2007.08", "Lascoste Product Study Group (consecutive)", "LACOSTE 제품런칭 사전조사 순차통역"], ["2007.07", "Meeting between the Algerian Minister of Land Planning and Environment and Korea Land Corporation on new town development (consecutive)", "알제리 신도시 개발관련 국토개발환경부 장관 – 한국토지공사 면담 순차통역"], ["2007.07", "Dior Product Launching Seminar (simultaneous)", "디올 신제품 런칭 행사 동시통역"], ["2007.06", "ITER Project Seminar (simultaneous)", "한불기술협력세미나(ITER) 동시통역"], ["2007.04", "Seoul Collection – Seoul City Mayor Press Conference (simultaneous)", "서울컬렉션 서울시장 간담회 동시통역"], ["2007.04", "CEA – Minister of Science and Technology (consecutive)", "프랑스 원자력청장 – 과학기술부총리 면담 순차통역"], ["2007.04", "LG Group Digital Display –Press Conference (consecutive)", "LG 그룹 Digital display 사업팀 해외프레스 초청 간담회 순차통역"], ["2007.03", "Korea-France Art Conservation Seminar (simultaneous)", "한불보존과학 세미나 동시통역"], ["2007.03", "Seoul ASEM Institute for International Relations – International Symposium on Korea-France Diplomatic Relations: Retrospect and Prospect (simultaneous)", "아셈연구원 심포지엄 동시통역"], ["2007.01", "Korean Society of Basic Design & Art – International Symposium (simultaneous)", "한국기초조형학회 동시통역"], ["2006.12", "Korea-France Nuclear Seminar (simultaneous)", "한불원자력산업 세미나 동시통역"], ["2006.11", "Maison Hermes Dosan Park – Opening Ceremony (simultaneous)", "메종 에르매스 개관 기념식 동시통역"], ["2006.11", "Brukina Faso Prime Minister–KOICA Meeting (consecutive)", "부르키나 파소 총리 – 국제협력단 회견 순차통역"], ["2006.11", "SOPEXA (Societe pour l’Expansion des Ventes des Produits Agricoles et Alimentaires) – French Wine Tasting Series (consecutive)", "프랑스농식품진흥공사 주최 와인 홍보행사 순차통역"], ["2006.10", "National Museum of Korea – Press Interview of Henri Loyrette, Director of the Louvre Museum (simultaneous)", "용산국립중앙박물관 초청 루브르 박물관장 인터뷰 동시통역"], ["2006.10", "OECD Committee for Science and Technology Policy (CSTP) – General Assembly (simultaneous)", "OECD 과학기술정책위원회 동시통역"], ["2006.08", "Amore–Pacific Co. (La Neige) – Product and Store Design Presentation (consecutive)", "㈜ 태평양 아모레퍼시픽 라네즈 제품 및 매장디자인 프리젠테이션 순차통역"], ["2006.07", "Guy Sorman – Book Launching Ceremony (consecutive)", "기 소르망 출판기념회 순차통역"], ["2006.06", "OECD workshop for Online Privacy (simultaneous)", "OECD 온라인 정보보호 및 사생활 보호규정 회의 동시통역"], ["2006.06", "Korea–France History Society, Hanyang University (simultaneous)", "한양대학교 한불역사학회 동시통역"], ["2006.06", "SOPEXA (Societe pour l'Expansion des Ventes des Produits Agricoles et Alimentaires) – Sommelier Competition (consecutive)", "프랑스 농식품 진흥공사 주최 소믈리에 대회 결승 순차통역"], ["2006.06", "ACEPF (Association Coréenne des Etudes Politiques Françaises) – International Symposium on North East Asia and France (simultaneous)", "한불정치학회 동시통역"], ["2006.06", "Native Language Internet Consortium (consecutive)", "자국어인터넷서비스컨소시엄 순차통역"], ["2006.05", "World Association of Entrepreneurs – FCEM World Committee Meeting (simultaneous)", "세계여성기업인 협회 동시통역"], ["2006.04", "International Pharmaceutical Authorities Meeting (simultaneous)", "국제의약품당국자협회 동시통역"], ["2006.03", "Korea–French Negotiations for Tripartite Committee of Labor, Government and Management (consecutive)", "한불 노사정위원회 실무협상 통역"], ["2006.03", "SOPEXA (Societe pour l’Expansion des Ventes des Produits Agricoles et Alimentaires) – Sopexa French Wine Tasting Series (consecutive)", "프랑스 농식품 진흥공사 보르도 와인 시음회 순차통역"], ["2006.03", "SOPEXA (Societé pour l’Expansion des Ventes des Produits Agricoles et Alimentaires) – Bird Flu Seminar (consecutive)", "프랑스 농식품 진흥공사 조류독감 관련 설명회 순차통역"], ["2006.02", "The 120th Anniversary of Diplomatic Relations between Korea and France, Commemorative Events (simultaneous)", "한불수교 120주년 기념행사 동시통역"], ["2006.02", "LG Digital Appliance – Promotional Press Tour in France (consecutive)", "LG DA 프랑스 프레스 투어 수행통역"], ["2006.01", "SOPEXA (Societe pour l'Expansion des Ventes des Produits Agricoles et Alimentaires) – French Pork Seminar (simultaneous)", "프랑스 농식품 진훙공사 주최 프랑스 돈육세미나 동시통역"], ["2005.12", "SOPEXA (Societe pour l'Expansion des Ventes des Produits Agricoles et Alimentaires) – Saint–Emilion Wine Seminar (consecutive)", "프랑스 농식품 진흥공사 주최 생떼밀리용 와인 세미나 순차통역"], ["2005.12", "Korea–Guinea Negotiation for Fisheries Agreement (consecutive)", "한-기니 어업협력 관련 협상 순차 통역"], ["2005.10", "Chuncheon Anitown Festival (simultaneous)", "제9회 춘천애니타운 페스티발 공개강의 동시통역"], ["2005.10", "The 60th National Liberation Day – Official Ceremony (simultaneous)", "광복절 60주년 기념행사 동시통역"], ["2005.10", "Biotherme – Consumer Study Group (simultaneous)", "Biotherme 소비자 조사 동시통역"], ["2005.09", "7th World Comic Artists Conference and 9th Bucheon International Comics Festival (simultaneous)", "제7차 세계만화가대회 및 제9차 부천국제만화축제 동시통역"], ["2005.08", "International Poetry Festival for World Peace (simultaneous)", "세계평화시인대회 동시통역"], ["2005.08", "KEPCO President – Ivory Coast Delegation Meeting (consecutive)", "한국전력사장 -코트디부아르 대표단 면담 통역"], ["2005.07", "LG Electronics – Press Conference (consecutive)", "프랑스 기자단 LG 전자 방문 수행통역"], ["2005.06", "Korea–French Forum of industrial cooperation (simultaneous)", "한불산업기술협력포럼 동시통역"], ["2005.06", "International Whaling Commission – IWC Meeting (simultaneous)", "국제포경위원회 지속적개발국회의원 모임 동시통역"], ["2005.06", "Korea–Guinea Maritime and Fisheries Minister Talks (consecutive)", "한국 기니아 양국 해양수산부 장관 면담 순차통역"], ["2005.05", "KEPCO–EDF (Electricite de France) Meeting (consecutive)", "프랑스전력공사 및 한국전력 사장 면담 순차통역"], ["2004.11", "Pacific Cosmetics Co. – Product Launch Seminar (consecutive)", "㈜ 태평양 신제품 출시 순차통역"], ["2004.10", "International Symposium of Korean Academy of Arts (simultaneous)", "대한민국 예술원 50주년 기념 국제심포지엄 동시통역"], ["2004.09", "International Conference of National Institutions of Human Rights (simultaneous)", "세계국가인권기구대회 서울총회 동시통역"], ["2004.09", "KT Management Institute – Digital Convergence Seminar (simultaneous)", "KT 경영연구소 주최 디지털 컨버젼스 관련 특강 동시통역"], ["2004.07", "Poongsung Trading-Kumho HT-Vermont Meeting – Lamp Product Development (consecutive)", "풍성교역 금호 HT, 프랑스 Vermont 社 전구 개발 기술회담 순차통역"], ["2004.06", "IDATE–KF–KTF–Hanaro Telecom Meeting (consecutive)", "유럽전기통신협회(IDATE) KF, KTF, 하나로 통신과의 미팅 순차통역"], ["2004.05", "Lacoste CRM Meeting (consecutive)", "Lacoste CRM 시스템 도입관련 IT 발표회 순차통역"], ["2004.04", "ACEPF (Association Coréenne des Etudes Politiques Françaises) – International Symposium on Elections and Political Funds (simultaneous)", "한국 프랑스 정치학회 프랑스 정치자금 관련 동시통역"], ["2004.04", "Institute of Foreign Affairs and National Security (IFANS) – Special Lecture by Jacques Marseille (consecutive)", "외교안보연구원 주최 Jacques Marseille(역사학자) 초청 강연회순차통역"], ["2004.04", "Film Festival of Jeonju – Film Makers’ Forum (simultaneous)", "전주국제영화제 필름메이커스 포럼 동시통역"], ["2003.11", "Christian Dior – Press Conference (simultaneous)", "크리스찬 디올 제품 설명 기자회견 동시통역"], ["2003.10", "Art Sonje Center – Artist Lecture Series (consecutive)", "아트선재센터 예술인 초청 강연회 순차통역"], ["2001.11", "Korea–France Social Security Agreement (simultaneous)", "한불사회보장협정 동시통역"], ["2000.09", "Seoul International Literature Forum (simultaneous)", "서울 국제문학 포럼 동시통역"], ["1999.05", "Korea Educational Development Institute – International Education Symposium (simultaneous)", "한국교육개발원 주최 교육 심포지움 동시통역"], ["1999.03", "Minister of Maritime Affairs of France (consecutive)", "프랑스 해양부 차관 순차통역"], ["1998.09", "Hair World Congress (simultaneous)", "98 헤어월드 서울총회 동시통역"], ["1998.04", "Sookmyung Women’s University – Women’s Studies Symposium (simultaneous)", "숙명여대 주최 여성학 심포지엄 통역"], ["1998.04", "Metropolis Congress of Seoul (simultaneous)", "세계도시연합회 서울총회 동시통역"], ["1997.11", "World Veterans Federation – WVF General Assembly (simultaneous)", "세계 제대군인연맹 서울총회 동시통역"], ["1997.10", "Daesan Foundation – Special Lecture by Alain Robbe–Grillet (simultaneous)", "대산재단 초청 로브 그리예 강연회 동시통역"], ["1997.08", "Biennial of Kwangju (consecutive)", "97 광주 비엔날레 기자회견 순차통역"], ["1997.07", "Official Visit by Vice Premier of Laos (consecutive)", "라오스 부수상 방한시 수행 통역"], ["1997–2001", "Canadian Embassy – Immigration Service (consecutive)", "주한 캐나다 대사관 이민국 전담 통역"], ["1996.08", "Official Visit by Quebec Minister for International Relations (consecutive)", "퀘벡주 국제관계장관 방한시 수행 통역"]];
+const TG=[
+["2005–2009","Korean–French and French–Korean simultaneous interpreting","한불·불한 동시통역"],
+["2004–2011","French–Korean and Korean–French consecutive interpreting","불한·한불 순차통역"],
+["2000–2005","French–Korean general translation","불한 일반번역"],
+["2004–2005","French–Korean economic and industrial translation","불한 산업경제번역"],
+["2009","Translation seminar","번역세미나"],
+["2011","Thematic readings in interpreting and translation","통번역주제강독"],
+["2021","Readings in interpreting and translation: Interpreting ethics","통번역강독: 통역윤리"],
+["2023–2024","Ethics of translation and interpreting","통번역과 윤리"]
+];
+const TD=[
+["2008, 2017–2018","Translation theory (Department of French Language and Literature)","번역론 (불어불문학과)"],
+["2014","Research methodology in interpreting and translation studies (Department of English Translation)","통번역학연구방법론 (영어번역학과)"],
+["2022, 2025","Ethics of translation and interpreting (Department of English Translation)","통번역과 윤리 (영어번역학과)"],
+["2026","Development of Interpreting and Translation Studies (Department of English Translation)","통번역학 발전사 (영어번역학과)"],
+["2017, 2020","History of Translation Studies (Department of English Translation)","번역학의 역사 (영어번역학과)"]
+];
+const TU=[
+["2007–2023","Korean–French translation practice","한불번역연습"],
+["2008","French translation practice","프랑스어번역연습"],
+["2015–2021","Korean–French interpreting practice","한불통역연습"],
+["2013","Introduction to interpreting","통역입문"],
+["2024–2025","Introduction to Korean–French interpreting and translation","한불통번역입문"],
+["2006–2017","French interpreting practicum","프랑스어통역실습"],
+["2015–2020","Seminar in French Translation Studies","프랑스번역학세미나"],
+["2020","Language and translation","언어와 번역"],
+["2021","Social media and translation","소셜미디어와 번역"],
+["2022","Understanding international refugees (PBL, team-taught)","PBL 팀티칭: 국제난민의 이해"],
+["2005–2026","French composition","프랑스어작문"],
+["2014–2026","French logic and summary","프랑스어 논리와 요약"],
+["2020–2026","Creative writing in French","프랑스어 크리에이티브 라이팅"],
+["2007, 2022","Elementary French reading","초급불강독"],
+["2013","Intermediate French reading","중급불강독"],
+["2023–2025","Advanced French text reading","고급프랑스어텍스트강독"],
+["2023","French grammar fundamentals","프랑스어기초문법완성"],
+["2016–2017","French listening and pronunciation","프랑스어 듣기와 발음"],
+["2014–2015","Liberal arts seminar in French studies","프랑스학교양세미나"],
+["2013, 2015","Seminar in major and liberal arts","전공교양세미나"],
+["2015–2026","Freshman seminar","신입생세미나"]
+];
+const TE=[
+["2022","Theories of interpreting and translation (doctoral program in Interpretation and Translation Studies)","통번역이론 (통번역학 박사과정)"],
+["2016","Research methodology II (doctoral program in Interpretation and Translation Studies)","연구방법론II (통번역학 박사과정)"],
+["2011","Seminar in translation theory (doctoral program in Interpretation and Translation Studies)","번역이론세미나 (통번역학 박사과정)"]
+];
+const TDG=[["2018","Studies in translation history","번역사연구"]];
+const TK=[["2010","French–Korean translation analysis","불한번역분석"]];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const LN={en:{en:"English",fr:"French",ko:"Korean",all:"All"},ko:{en:"영어",fr:"프랑스어",ko:"한국어",all:"전체"}};
+const IX={"KCI candidate":"KCI 후보","Proceedings":"학술대회 발표집"};
+let lang="en",filt="all";
+const venue=p=>{const j=J[p[6]];const name=lang==="ko"?(j[0]||j[1]):(j[0]?`${j[1]} (${j[0]})`:j[1]);return name+(p[7]?` ${p[7]}`:"")};
+const renderPubs=()=>{
+ const xs=P.filter(p=>filt==="all"||p[1]===filt);
+ const ys=[...new Set(xs.map(p=>p[0]))].sort((a,b)=>b-a);
+ document.getElementById("list").innerHTML=ys.map(y=>`<div class="year"><h4>${y}</h4><ul class="pubs">${xs.filter(p=>p[0]===y).map(p=>{
+  const main=lang==="en"&&p[3]?p[3]:p[2];
+  const sub=p[3]?(lang==="en"?p[2]:p[3]):"";
+  const note=lang==="en"&&p[1]==="ko"?`<span class="tag">in Korean</span>`:"";
+  const idx=p[8]?`<span class="tag">${esc(lang==="ko"&&IX[p[8]]?IX[p[8]]:p[8])}</span>`:"";
+  const doi=p[9]?` · <a href="https://doi.org/${esc(p[9])}">doi:${esc(p[9])}</a>`:"";
+  return `<li style="--c:var(--${p[1]})"><span class="t">${esc(main)}</span>${note}${sub?`<span class="o m">${esc(sub)}</span>`:""}<span class="o">${esc(lang==="en"?p[5]:p[4])} · <span class="m">${esc(venue(p))}</span>${idx}${doi}</span></li>`}).join("")}</ul></div>`).join("");
+ const c={all:P.length};P.forEach(p=>c[p[1]]=(c[p[1]]||0)+1);
+ document.getElementById("filt").innerHTML=["all","en","fr","ko"].map(k=>`<button type="button" id="f-${k}" data-f="${k}" aria-pressed="${k===filt}">${LN[lang][k]} (${c[k]})</button>`).join("");
+};
+document.getElementById("filt").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;filt=b.dataset.f;renderPubs()});
+const rows=(id,xs,f)=>{document.getElementById(id).innerHTML=xs.map(f).join("")};
+const renderRest=()=>{
+ const two=b=>`<li><span class="d">${b[0]}</span><span><span class="t">${esc(b[1])}</span><span class="o m">${esc(lang==="en"?b[2]:b[3])}</span></span></li>`;
+ rows("books-l",BOOKS,two);
+ rows("trans-l",TRANS,two);
+ rows("talks-l",TALKS,t=>{const en=lang==="en";const main=en&&t[2]?t[2]:t[1];const tag=en&&!t[2]?'<span class="tag">in Korean</span>':"";const orig=en&&t[2]?`<span class="o m">${esc(t[1])}</span>`:"";return `<li><span class="d">${t[0]}</span><span><span class="t">${esc(main)}</span>${tag}${orig}<span class="o m">${esc(en?t[3]:t[4])}</span></span></li>`});
+ const yrs=t=>(t[0].match(/\d{4}/g)||[]).map(Number),rk=(a,b)=>{const x=yrs(a),y=yrs(b);return (y.length?Math.max(...y):0)-(x.length?Math.max(...x):0)||(y.length?Math.min(...y):0)-(x.length?Math.min(...x):0)};[TG,TD,TU,TE,TDG,TK].forEach(a=>a.sort(rk));
+ const tr=t=>`<li><span class="d">${t[0]}</span><span>${esc(lang==="en"?t[1]:t[2])}${lang==="en"?`<span class="o m">${esc(t[2])}</span>`:""}</span></li>`;
+ rows("teach-g",TG,tr);rows("teach-d",TD,tr);rows("teach-u",TU,tr);rows("teach-e",TE,tr);rows("teach-dg",TDG,tr);rows("teach-k",TK,tr);
+ rows("interp-l",INT_ALL,x=>`<li><span class="d">${x[0]}</span><span>${esc(lang==="en"?x[1]:x[2])}</span></li>`);
+ rows("interp-top",INT_TOP,x=>`<li><span class="d">${x[0]}</span><span>${esc(lang==="en"?x[1]:x[2])}</span></li>`);
+ const ys=P.map(p=>p[0]);
+ document.getElementById("tl-n").textContent=lang==="en"?`· ${P.length} articles, ${Math.min(...ys)}–${Math.max(...ys)}`:`· ${P.length}편, ${Math.min(...ys)}–${Math.max(...ys)}`;
+};
+const s=document.getElementById("tl");
+const draw=()=>{
+ const W=s.clientWidth,H=s.clientHeight,ml=14,mr=14,mb=30,y0=1999,y1=2027;
+ const x=y=>ml+(y-y0)/(y1-y0)*(W-ml-mr);
+ const base=H-mb,gap=Math.min(24,(base-10)/7),r=Math.max(3,Math.min(8,gap/2.4,(W-ml-mr)/(y1-y0)/2.4));
+ let o=`<line x1="${ml}" x2="${W-mr}" y1="${base}" y2="${base}" stroke="var(--rule)" stroke-width="2"/>`;
+ for(let y=2000;y<=2026;y++){const big=y%5===0;o+=`<line x1="${x(y)}" x2="${x(y)}" y1="${base}" y2="${base+(big?7:4)}" stroke="var(--rule)" stroke-width="${big?2:1}"/>`;if(big)o+=`<text x="${x(y)}" y="${base+22}" text-anchor="middle">${y}</text>`}
+ const ord={en:0,fr:1,ko:2};
+ [...new Set(P.map(p=>p[0]))].forEach(y=>{P.filter(p=>p[0]===y).sort((a,b)=>ord[a[1]]-ord[b[1]]).forEach((p,i)=>{o+=`<circle cx="${x(y)}" cy="${base-gap*(i+.75)}" r="${r}" fill="var(--${p[1]})"><title>${y} · ${esc(p[3]||p[2])}</title></circle>`})});
+ s.innerHTML=o;
+};
+const ro=new ResizeObserver(draw);ro.observe(s);
+const btns=[...document.querySelectorAll(".lang button")];
+const setLang=l=>{lang=l;document.documentElement.lang=l;btns.forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.set===l)));renderPubs();renderRest();try{localStorage.setItem("lang",l)}catch(e){}};
+btns.forEach(b=>b.addEventListener("click",()=>setLang(b.dataset.set)));
+let l0="en";try{l0=localStorage.getItem("lang")||"en"}catch(e){}
+setLang(l0==="ko"?"ko":"en");
+document.getElementById("cp-mail").addEventListener("click",async e=>{const b=e.currentTarget,a="leehyang@hufs.ac.kr";let ok=false;try{await navigator.clipboard.writeText(a);ok=true}catch(_){const t=document.createElement("textarea");t.value=a;document.body.appendChild(t);t.select();try{ok=document.execCommand("copy")}catch(_){}t.remove()}const old=b.innerHTML;b.textContent=ok?(lang==="en"?"Copied":"복사됨"):a;setTimeout(()=>{b.innerHTML=old},1800)});
+}
+</script>
+</body>
+</html>
